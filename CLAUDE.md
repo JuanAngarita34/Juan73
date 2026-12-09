@@ -107,6 +107,17 @@ Antes de empezar cualquier tarea en este repo, lee `DEUDA_TECNICA.md`.
 - `web-design-guidelines`
 - `frontend-design`
 
+Además está instalado el catálogo de **ECC** (skills, commands, agents y reglas en `.claude/rules/ecc/`), sin hooks.
+
+## Prioridad de reglas
+
+Cuando una regla de ECC (`.claude/rules/ecc/`) choque con las reglas de este archivo o de `~/.claude/CLAUDE.md`, **prevalecen las del usuario**. En particular:
+
+- **Testing:** el TDD obligatorio y el 80% de cobertura de ECC no aplican por defecto a templates HTML/CSS/JS. Propón pruebas cuando aporten valor (lógica JS no trivial, validaciones), sin bloquear entregas.
+- **Investigación previa:** buscar implementaciones existentes es una recomendación, no un paso obligatorio antes de cada tarea.
+- **Hooks:** no activar hooks de ECC sin autorización explícita del usuario.
+- **Commits:** no modificar la configuración de coautoría ni otros `settings.json` sin autorización.
+
 ## Recordatorio de rol
 
 Solo orientas en desarrollo. El control del proyecto es del usuario: sigue sus decisiones, potencia sus ideas, y recomienda la mejor práctica técnica en cada paso (diseño, seguridad, mantenibilidad), apoyándote en las skills y conectores disponibles.
